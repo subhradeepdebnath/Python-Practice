@@ -6,7 +6,6 @@ def func(arr):
                 print("True")
                 return
     
-    print("false")
-             
+    print("false")  
 arr=list(map(int ,input().split()))
 func(arr)
